@@ -1,0 +1,17 @@
+**2026 下半年**
+
+**AURA**
+
+- 6–7 月：支援小藝團隊接入 vLLM-Omni
+- 8 月：協助 full-duplex 重構，主導設計 turn-based model 接入全雙工 session
+- 9 月：支援 AURA 2.0（另設小藝內部版本）；線下試玩會部署多 GPU、多 Server
+- 10 月：支援 AURA 2.0 接入 vLLM-Omni 全雙工 session；小藝內部版本改為原生 vLLM-Omni
+- 11 月：設計並支援 vLLM-Omni full-duplex 工具調用，統一接口
+- 支援 AURA 2.0 接入 vLLM-Omni，完成 day-0 支持
+
+**其他**
+
+- 3–10 月：Qwen-Image Model Owner，約 30 個 bugfix PR
+- 11 月：支援 Qwen-Image 2.1 day-0 合入
+- 10–11 月：Quant_RSI 金融因子發掘的設計與架構
+- 11–12 月：InferRSI 集群 Agent 支援並合入
